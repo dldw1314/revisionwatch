@@ -1,0 +1,113 @@
+{
+  "sha256": "b3e2b87b9ffb61192bf32bc0faf6a98abe4d4b0d1bcf4ff9727ac29c0958d7a3",
+  "transactions": [
+    {
+      "method": "deploy",
+      "args": [],
+      "hash": "0x95fc42a1dfb0107809a049dbcbb68eaebda1291a04912bebca29adfc695f1323",
+      "sender": "0x042b2bEC4FcB0278A233D099C8171d5701A47F6F",
+      "state": "finalized",
+      "outcome": "accepted",
+      "execution": "FINISHED_WITH_RETURN"
+    },
+    {
+      "method": "register",
+      "args": [
+        "base",
+        "USA",
+        "2023",
+        "80"
+      ],
+      "hash": "0x0afe6bb8ca92746e31f87e4911e49caed031b7df0ac8b85f441f4cfccad342bf",
+      "sender": "0x042b2bEC4FcB0278A233D099C8171d5701A47F6F",
+      "state": "finalized",
+      "outcome": "accepted",
+      "execution": "FINISHED_WITH_RETURN",
+      "result": {
+        "area": "USA",
+        "baseline": [
+          "2026-12-16",
+          333996304,
+          336755052
+        ],
+        "index": 0,
+        "key": "0x042b2bec4fcb0278a233d099c8171d5701a47f6f-base",
+        "latest_vintage": "2026-12-16",
+        "met": true,
+        "min_bps": 80,
+        "source": "https://api.worldbank.org/v2/country/USA/indicator/SP.POP.TOTL?date=2022:2023&format=json",
+        "status": "BASELINE",
+        "ts": 1798524578,
+        "year": 2023
+      }
+    },
+    {
+      "method": "register",
+      "args": [
+        "higher",
+        "USA",
+        "2023",
+        "90"
+      ],
+      "hash": "0x1f4a0125d467bc784c23a1930076460a2c4612c76840456242e39ba89175f46f",
+      "sender": "0x042b2bEC4FcB0278A233D099C8171d5701A47F6F",
+      "state": "finalized",
+      "outcome": "accepted",
+      "execution": "FINISHED_WITH_RETURN",
+      "result": {
+        "area": "USA",
+        "baseline": [
+          "2026-12-16",
+          333996304,
+          336755052
+        ],
+        "index": 0,
+        "key": "0x042b2bec4fcb0278a233d099c8171d5701a47f6f-higher",
+        "latest_vintage": "2026-12-16",
+        "met": false,
+        "min_bps": 90,
+        "source": "https://api.worldbank.org/v2/country/USA/indicator/SP.POP.TOTL?date=2022:2023&format=json",
+        "status": "BASELINE",
+        "ts": 1798524701,
+        "year": 2023
+      }
+    },
+    {
+      "method": "recheck",
+      "args": [
+        "0x042b2bec4fcb0278a233d099c8171d5701a47f6f-base"
+      ],
+      "hash": "0x81387cbee5465f99e1f970c6e1c3f4a57bef45485d52f7781030749b0e6664ff",
+      "sender": "0x042b2bEC4FcB0278A233D099C8171d5701A47F6F",
+      "state": "finalized",
+      "outcome": "accepted",
+      "execution": "FINISHED_WITH_RETURN",
+      "result": {
+        "baseline": [
+          "2026-12-16",
+          333996304,
+          336755052
+        ],
+        "baseline_met": true,
+        "changes": [
+          0,
+          0
+        ],
+        "index": 1,
+        "key": "0x042b2bec4fcb0278a233d099c8171d5701a47f6f-base",
+        "latest_vintage": "2026-12-16",
+        "met": true,
+        "min_bps": 80,
+        "observed": [
+          "2026-12-16",
+          333996304,
+          336755052
+        ],
+        "source": "https://api.worldbank.org/v2/country/USA/indicator/SP.POP.TOTL?date=2022:2023&format=json",
+        "status": "UNCHANGED",
+        "ts": 1798524891
+      }
+    }
+  ],
+  "address": "0xFb1D77ea808895C96e3c7E39A4b5dF76a1919977"
+}
